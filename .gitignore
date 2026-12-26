@@ -57,6 +57,7 @@ temp/
 .vscode/
 lib/glfw/
 .DS_Store
+flake.lock
 
 # Special shader files
 mlx_*_shader.c
